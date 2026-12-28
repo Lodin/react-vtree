@@ -13,13 +13,13 @@ This package provides a lightweight and flexible solution for rendering large tr
 
 ```bash
 # npm
-npm i react-window react-vtree
+npm i react-window@^1.8.5 react-vtree
 
 # Yarn
-yarn add react-window react-vtree
+yarn add react-window@^1.8.5 react-vtree
 ```
 
-**Requires React 18 or later** (peer dependency).
+Requires React 18 or later and react-window 1.x (at least 1.8.5). The 2.x API no longer exports `FixedSizeList` and `VariableSizeList`.
 
 ## Usage
 
